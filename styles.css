@@ -13,12 +13,13 @@ body {
   background-color:azure;
 }
 
+/*Both the header and the 'this website is awesome' section share the same format*/
 .header,
 .container-one {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 40px;
+  padding: 12px 40px 60px;
   background-color: #1f2937;
   color: #F9FAF8;
 }
@@ -28,6 +29,7 @@ body {
   font-weight: 900;
 }
 
+/*This is for the links on the header*/
 ul {
   display: flex;
   gap: 16px;
@@ -42,10 +44,10 @@ a {
 }
 
 .left-content {
-  max-width: 50%;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  margin-right: 50px;
 }
 
 p {
@@ -53,6 +55,32 @@ p {
 }
 
 .title {
-  font-size: 40px;
+  font-size: 48px;
   font-weight: bold;
+}
+
+.text {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.button-one {
+  padding: 6px 24px;
+  border-radius: 6px;
+  background: #3882F6;
+  border: 1px solid #3882F6;
+  color: #F9FAF8;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/*This is where the image goes. It has fixed dimensions*/
+.placeholder {
+  width: 400px;
+  height: 230px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #6d737c;
 }
