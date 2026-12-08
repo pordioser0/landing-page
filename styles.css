@@ -10,23 +10,18 @@ body {
   margin: 0;
   font-family: Roboto, sans-serif;
 
-  background-color:azure;
+  background-color: #F9FAF8;
 }
 
 /*Both the header and the 'this website is awesome' section share the same format*/
 .header,
-.container-one {
+.container-one,
+.container-two {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 40px 60px;
+  padding: 12px 60px 60px;
   background-color: #1f2937;
-  color: #F9FAF8;
-}
-
-.logo {
-  font-size: 24px;
-  font-weight: 900;
 }
 
 /*This is for the links on the header*/
@@ -44,23 +39,26 @@ a {
 }
 
 .left-content {
+  width: 50%;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   margin-right: 50px;
+  color: #F9FAF8;
 }
 
 p {
   margin: 0;
 }
 
-.title {
+.main-title {
+  margin-bottom: 12px;
   font-size: 48px;
   font-weight: bold;
 }
 
 .text {
-  margin-bottom: 8px;
+  margin-bottom: 12px;
   font-size: 18px;
 }
 
@@ -76,11 +74,29 @@ p {
 
 /*This is where the image goes. It has fixed dimensions*/
 .placeholder {
-  width: 400px;
-  height: 230px;
-  flex-shrink: 0;
+  width: 50%;
+  height: auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #6d737c;
+}
+
+/*Here's the 'Some random information' section styling*/
+.container-two {
+  display: flex;
+  flex-direction: column;
+
+  background-color: lightpink;
+}
+
+.sub-title {
+  margin: 20px 0;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.image {
+  width: 100px;
+  height: 100px;
+  background-color: red;
 }
