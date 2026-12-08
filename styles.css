@@ -60,7 +60,7 @@ p {
   font-size: 18px;
 }
 
-.button-one {
+.button {
   padding: 6px 24px;
   border-radius: 6px;
   background: #3882F6;
@@ -77,19 +77,18 @@ p {
 }
 
 /* This is the second section of the page*/
-.container-two {
+.container-two,
+.container-three {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 12px 60px 60px;
+  padding: 80px 60px;
   color: #1f2937;
-
-  border: 1px solid black;
 }
 
 .sub-title {
-  margin: 20px 0;
+  margin-bottom: 20px;
   font-size: 32px;
   font-weight: bold;
 }
@@ -112,4 +111,56 @@ p {
 .cover {
   width: 150px;
   border-radius:12px
+}
+
+/*Quote section*/
+.container-three {
+  background-color: #E5E7EB;
+  font-style: italic;
+  text-align: center;
+}
+
+.author {
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  align-self: flex-end;
+}
+
+/*This is the 'Listen now' section*/
+.container-four {
+  padding: 80px 60px;
+}
+
+.sub-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 80px;
+  gap: 10px;
+  border-radius: 6px;
+  background: #3882F6;
+}
+
+.promo {
+  font-weight: bold;
+  color: #F9FAF8;
+}
+
+.promo-text {
+  color: #dce0e8;
+}
+
+/*This is the extra-styling for the second button*/
+.below {
+  flex-shrink: 0;
+  align-self: center;
+  border: 1px solid #F9FAF8;
+}
+
+.footer {
+  padding: 16px;
+  font-size: 16px;
+  text-align: center;
+  background-color: #1f2937;
+  color: #F9FAF8;
 }
