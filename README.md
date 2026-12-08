@@ -26,6 +26,6 @@ Author: Freepnglogo
 Source: https://freepnglogo.com/facebook-logo-png-image
 
 <!-- Image, photos & pictures credits -->
-Names: babylon.jpeg, cleveland.jpeg, patient-zero,jpeg, pin-clouding.jpeg
+Names: babylon.jpeg, cleveland.jpeg, patient-zero.jpeg, pin-clouding.jpeg
 Author: © 2026 Taylor Nation, LLC
 Source: https://www.taylorswift.com/
