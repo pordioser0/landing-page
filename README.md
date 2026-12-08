@@ -1,31 +1,40 @@
-# landing-page
+# The Life of a Showgirl: The Encore (Landing Page Project)
 
-<!-- Logo/signature credits -->
-Name: signature.svg
-Author: SFLANY, CC BY-SA 4.0, via Wikimedia Commons.
-Source: https://commons.wikimedia.org/wiki/File:Taylorswiftlogo.png
+A promotional page for the release of the deluxe version of Taylor Swift's 12th 'The Life of a Showgirl'.
 
-Name: Instagram_logo_2022.svg
-Author: Instagram, Public domain, via Wikimedia Commons.
-Source: https://commons.wikimedia.org/wiki/File:Instagram_logo_2022.svg
+This project was created as part of The Odin Project, making use of everything learned about HTML and CSS basics.
 
-Name: YouTube_full-color_icon_(2017).svg
-Author: YouTube Vector: Jarould, Public domain, via Wikimedia Commons.
-Source: https://commons.wikimedia.org/wiki/File:YouTube_full-color_icon_(2017).svg
+## Preview
 
-Name: Tiktok_icon.svg
-Author: Ionic Team, Public domain, via Wikimedia Commons
-Source: https://commons.wikimedia.org/wiki/File:Ionicons_logo-tiktok.svg
+![Landing Page Project Preview](./images/preview.png)
 
-Name: X_icon.svg
-Author: X Corp.Placed inside a circle by It's moon., Public domain, via Wikimedia Commons
-Source: https://commons.wikimedia.org/wiki/File:X_icon.svg
+## Live Demo
 
-Name: 2023_Facebook_icon.svg
-Author: Freepnglogo
-Source: https://freepnglogo.com/facebook-logo-png-image
+[View Live Demo](https://pordioser0.github.io/landing-page/)
 
-<!-- Image, photos & pictures credits -->
-Names: babylon.jpeg, cleveland.jpeg, patient-zero.jpeg, pin-clouding.jpeg
-Author: © 2026 Taylor Nation, LLC
-Source: https://www.taylorswift.com/
+## Features
+
+- Navigation bar with a svg image as logo and a list with links to social media
+- Album release announcement section with an embedded Spotify preview.
+- Section with all four new tracks as singles.
+- Reflective recent quote from the artist.
+- Promotional card linked to the artist's actual streaming sites profiles.
+
+## Technologies Used
+
+- **HTML5** - Structure and content of the page
+- **CSS3** - Styling and layout
+- **Google Fonts** - Roboto font
+
+## What I Learned
+
+- Working with HTML elements to place content
+- Embed different types of media such as images, videos and svg logos
+- Efficiently lay out an entire page using mainly Flexbox properties
+- Use CSS properties to manage spacing and style
+
+## Image Credits
+
+- [Taylor Swift fan made signature - SFLANY](https://commons.wikimedia.org/wiki/File:Taylorswiftlogo.png)
+
+- [Patient Zero photoshoot - Taylor Nation, LLC](https://www.taylorswift.com/)
